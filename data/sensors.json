@@ -1,0 +1,5 @@
+[
+  {"sensor_type": "temperature", "value": 21.8, "timestamp": "2024-05-01T11:00:00"},
+  {"sensor_type": "humidity", "value": 47.3, "timestamp": "2024-05-01T11:00:00"},
+  {"sensor_type": "pressure", "value": 1012.9, "timestamp": "2024-05-01T11:00:00"}
+]
